@@ -1,77 +1,47 @@
+<img src="assets/banner.svg" width="100%" alt="Alperen Gökbak, DevOps Engineer: Azure, Kubernetes, Terraform. Portsmouth, UK." />
+
 <div align="center">
-
-# Alperen Gökbak
-
-### DevOps Engineer · Cloud & Infrastructure
-
-<img src="https://komarev.com/ghpvc/?username=alperengokbak&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=DevOps+engineer+on+production+Azure;AKS+%C2%B7+Helm+%C2%B7+Terraform+%C2%B7+Bicep;MSc+student+in+Portsmouth%2C+UK;I+build+my+own+apps+in+Swift+and+Python" alt="DevOps engineer on production Azure. AKS, Helm, Terraform, Bicep. MSc student in Portsmouth, UK. I build my own apps in Swift and Python." />
 </div>
 
----
+### About me
 
-### About
+I'm a DevOps engineer at P3 Group. Most of my work is production Azure: AKS, Helm charts, Terraform and Bicep, and Azure DevOps pipelines, plus some AWS. Before that I worked at ConStraight, where I moved a European railway operator's DNS from on-premises to AWS with no downtime.
 
-DevOps Engineer at **P3**, designing and shipping cloud infrastructure on **Azure** with **Bicep**, **Terraform**, and **Azure DevOps** pipelines — from PostgreSQL Flexible Servers and Key Vaults to Kubernetes deployments and multi-stage CI/CD. Background spans cloud architecture (AWS DNS migrations, BGP, Route53), Azure administration (Intune, Entra ID), and full-stack development (Node.js / React).
+Since September 2026 I've also been doing an MSc in Computer Network Administration and Management at the University of Portsmouth. In my own time I build apps in Swift and Python, and I write about what I learn on [Medium](https://alperengokbak.medium.com/).
 
-I write about what I learn on [Medium](https://alperengokbak.medium.com/), and I'm always open to collaborating on interesting infrastructure or platform-engineering problems.
+### What I work with
 
----
+<img src="assets/terminal.svg" width="100%" alt="A terminal running kubectl get pods, terraform plan and helm upgrade." />
 
-### Tech Stack
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=azure,kubernetes,terraform,docker,aws,linux,githubactions,prometheus,grafana,python,swift,ts,java,spring,postgres,git&perline=8" alt="Azure, Kubernetes, Terraform, Docker, AWS, Linux, GitHub Actions, Prometheus, Grafana, Python, Swift, TypeScript, Java, Spring, PostgreSQL, Git" />
+</p>
 
-**Cloud & Infrastructure**
+### Things I built
 
-![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Azure Bicep](https://img.shields.io/badge/Bicep-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-
-**Containers & Orchestration**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
-
-**Languages & Frameworks**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-
-**Data & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
----
+| Project | What it does |
+|---|---|
+| [Notchpad](https://github.com/alperengokbak/notchpad) | Turns the MacBook notch into a small panel with music, files, reminders and a focus timer. Install with `brew install --cask alperengokbak/notchpad/notchpad` |
+| [Dictify](https://github.com/alperengokbak/dictify) | Dictation for macOS in Turkish and English that runs fully on the Mac |
+| Morsel *(private)* | iPhone food scanner and calorie tracker with its own scoring and a small AI service |
+| Jarvis *(private)* | Voice assistant for my Mac and iPhone, running on my own server |
+| Marketdesk *(private)* | Market research and paper trading app |
 
 ### Certifications
 
-![AZ-305](https://img.shields.io/badge/AZ--305%20Azure%20Solutions%20Architect%20Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AZ-104](https://img.shields.io/badge/AZ--104%20Azure%20Administrator%20Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AZ-900](https://img.shields.io/badge/AZ--900%20Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-305](https://img.shields.io/badge/AZ--305-Solutions_Architect_Expert-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-204](https://img.shields.io/badge/AZ--204-Developer_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-104](https://img.shields.io/badge/AZ--104-Administrator_Associate-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![AZ-900](https://img.shields.io/badge/AZ--900-Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![LFS158](https://img.shields.io/badge/LFS158-Introduction_to_Kubernetes-326CE5?style=for-the-badge&logo=linuxfoundation&logoColor=white)
 
----
+### Contributions
 
-### GitHub Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alperengokbak&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=alperengokbak&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
-<p>
-  <img src="https://streak-stats.demolab.com?user=alperengokbak&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-</p>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alperengokbak/alperengokbak/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/alperengokbak/alperengokbak/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph" />
+</picture>
 
 ### Connect
 
@@ -81,7 +51,5 @@ I write about what I learn on [Medium](https://alperengokbak.medium.com/), and I
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/17566207/alperen-g%C3%B6kbak)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/alperengokbak)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/alperengokbak)
-
----
 
 <a href="https://www.buymeacoffee.com/alperenSE"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="40" alt="Buy Me A Coffee" /></a>
